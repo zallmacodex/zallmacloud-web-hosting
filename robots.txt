@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hosting.zallmacode.my.id/sitemap.xml
-Sitemap: https://zallmacodex.github.io/zallmacloud/sitemap.xml
+Sitemap: https://zallmacodex.github.io/zallmacloud-web-hosting/sitemap.xml
