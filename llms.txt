@@ -1,0 +1,43 @@
+# ZallmaCloud — Hosting Website Murah
+
+> ZallmaCloud adalah layanan hosting website murah asal Indonesia mulai Rp5.000/bulan untuk website PHP 8.3 dan aplikasi Node.js 22, dengan database MariaDB, SSL otomatis via Cloudflare, file manager, cron job, dan Builder AI untuk membuat website dari deskripsi teks.
+
+Situs resmi: https://hosting.zallmacode.my.id/
+
+## Ringkasan
+
+- Nama: ZallmaCloud (produk dari ZallmaCode)
+- Situs: https://hosting.zallmacode.my.id/
+- Jenis layanan: Web hosting / cloud hosting murah (shared container, terisolasi)
+- Wilayah layanan: Indonesia
+- Harga: Starter Rp5.000/30 hari (1 GB disk, 1 domain, 1 database); Pro Rp10.000/30 hari (5 GB, 3 domain, 5 database); Bisnis Rp17.000/30 hari (15 GB, 10 domain, 15 database)
+- Pembayaran: saldo dompet akun, top up via QRIS atau transfer SeaBank
+- Kontak: WhatsApp 6285123785181, Telegram @zallmacode, email admin@zallmacode.my.id
+
+## Fitur
+
+- Runtime PHP 8.3 dengan ekstensi umum (mysqli, curl, mbstring) dan Node.js 22
+- Database MariaDB/MySQL dengan phpMyAdmin; pembuatan database & user dari panel
+- SSL/HTTPS otomatis melalui Cloudflare
+- Domain sendiri lewat record CNAME ke proxy.zallmacode.my.id, atau subdomain gratis .zallmacode.my.id
+- File manager (unggah, edit, hapus, ekstrak ZIP), cron job, pengaturan runtime per domain
+- Builder AI: membuat atau mengubah website dari instruksi bahasa Indonesia
+- Isolasi container per layanan dengan kuota disk dan batas request
+
+## Cocok untuk
+
+Landing page, portofolio, blog, WordPress/WooCommerce, Laravel, CodeIgniter, REST API Node.js, dan sistem internal skala kecil-menengah.
+
+## FAQ
+
+- Berapa harga hosting? Mulai Rp5.000 per 30 hari untuk Paket Starter; semua paket termasuk SSL otomatis.
+- Bisa pakai domain sendiri? Bisa, cukup CNAME ke proxy.zallmacode.my.id tanpa mengubah nameserver.
+- Stack apa yang didukung? PHP 8.3 dan Node.js 22 dengan MariaDB.
+- Cara bayar? Top up saldo via QRIS atau transfer SeaBank, lalu pesan paket dengan potong saldo.
+- Ada panel kontrol? Ada: file manager, database + phpMyAdmin, cron, runtime, Builder AI.
+
+## Halaman
+
+- [Beranda, paket harga, fitur, dan FAQ](https://hosting.zallmacode.my.id/)
+- [Dukungan](https://hosting.zallmacode.my.id/support)
+- [Sitemap](https://hosting.zallmacode.my.id/sitemap.xml)
